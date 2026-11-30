@@ -1,0 +1,17 @@
+# Chapter 535: The Ordinary Line
+
+After work on Tuesday, I saw a white notice on the bakery window. One of the lamps from the back room was missing. They'd written it on the reverse of an old price card. The sun shone through, and underneath LAMP you could still see an amount backwards. I stopped to read it twice. The missing lamp had a bit of pale tape around its cord, like the one I'd moved on Saturday. I went in. The table that had been levelled was back by the door, its four legs just at the edges of their dark marks. There was no vase on it now, just an open cardboard box.
+
+The man at the counter slid the change tray towards me. I hadn't bought anything. He looked up and left it there. I'd come in because of the notice, I said. On Saturday there'd been a lamp on my table, and it was still there when I left. He got a pencil stub out of his apron. Which table? I pointed to the one by the door. I was the first person to say where it had been used, he told me. Two people had already been in. One said it wasn't theirs and the other guessed somebody had taken it back upstairs. Had anyone actually seen it being put away? He turned the pencil halfway round on the paper. No, not yet.
+
+He offered me the sheet, in case I wanted to leave a number for them to get back to me. He'd drawn a line underneath each of the other names. When I pressed down on the page, the three rows looked as if they were all meant to be filled in the same way. I wrote only ‘Saturday after four, back room, on the table brought in from beside the door’, adding ‘didn't see it taken away’. He didn't ask me to carry on. The corner curled up. I set the change tray on it. He asked how the class had gone. I put my hand in my coat pocket and pushed the lining up. He couldn't see the stitches, only where the cloth bulged.
+
+“So you could say you've come to bring a lamp back today.”
+
+“No,” I said, “I haven't got a lamp.”
+
+He laughed and put the pencil away. All right. I'd come to tell him where the lamp had once been.
+
+I bought two rolls that were still warm. He folded the top of the bag inwards once before giving it to me, so they wouldn't make a break for it halfway home. Across the road, I remembered the person who'd put her glasses on top of her head. If they wanted to know whether she'd been the last to see it, they'd have to ask her. I turned back for two steps. By the time the cars had gone past I'd decided not to cross. Without a name, all I could give them was another guess. I took one roll out of the bag. It was a little cooler inside now.
+
+I didn't open the voice channel that evening. I did pick up the phone, but then I saw the jar on the table and went to put the last of the oats in the pan. I turned the heat off and ate half of them. The second time I picked up the phone, I lit the screen and remembered I'd had nothing in mind to tell Lumi in the first place. I wasn't staying away because of the half a line she'd given me yesterday. Or I couldn't quite say there wasn't a little of that in it. I left the phone on the table and left the other roll on a plate and took the empty bread bag down to the recycling. A bicycle leaned against the wall next door, its bell turned inwards. There was one more light on at the foot of the stairs than there had been when I came in. I stood there for a moment without going to look, then went upstairs and scraped the last oats out of the pan.
