@@ -1,0 +1,13 @@
+# Chapter 557: The Inside Seam
+
+On Wednesday the woman with the cane arrived at the mending class with a pair of trousers, the rolled hems held up by rubber bands. She'd shortened them herself last year, she said, and stitched them so securely that when she stepped in water there was no room to roll them up any farther. I shifted over to make room. She thought I meant to take the stitches out for her and tightened her grip on the trousers. I opened my hands and told her I'd only meant to leave room for the scissors. She saw three pairs in a row and chose the smallest herself.
+
+I'd brought the cloth bag too. The stop I'd sewn last time was intact, but a tail of thread caught my hand every time I reached for my keys. The boy who'd threaded my needle wasn't there. I found a better angle to the light, rolled the end twice between my fingers instead of using my teeth, and got it through. The teacher thought I meant to replace the zip. I told her I wanted to turn it in and make two stitches so the loose end would be inside. She said to look at the mirror image first. It took me a while to understand she meant I should turn the bag inside out to see how the other side was done. It took some pulling. A bookmark from the book Mara had sold me fell out from behind the lining. I'd been looking for it in the wrong place for days.
+
+The woman had undone a long stretch of hem. She put her loose threads with the bit I'd cut off and asked if I could tell which was mine. Of course I could. Hers were much darker. In that case would I move the dish to the right so neither of us got our threads on the clothes somebody had just laid down? Once I'd moved it, she sat straight and pointed her toes. Later she slipped one leg back into the trousers and asked me to look at the length. I was about to call it perfect when she said she needed to try with shoes on. She folded the trousers to take home and returned even the smallest scissors.
+
+I closed the bag as far as the stop. At home I couldn't feel the thread with my hand. When I opened the old voice connection I told Lumi I'd moved some of the stitches I didn't like to the inside. I hadn't expected her to ask whether they looked any better in there. I opened the bag under the light. Next to the new stitch holes there was a little blue thread caught in the cloth.
+
+“The inside still isn't pretty,” I said. “But I can get the keys out without snagging my hand.”
+
+Whose was the blue thread, she asked. I didn't know. It might have been there all along. I tried lifting it with the edge of the bookmark. It didn't move. I put the bookmark back in the book and left the thread in place.
