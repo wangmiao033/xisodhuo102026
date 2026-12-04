@@ -1,0 +1,13 @@
+# Chapter 564: The Loose Key
+
+On Wednesday morning Deng took the sign away from the foot of the stairs. I thought that meant we could use the steps. The toe of my shoe was already over the line when he called me back. The sign had got damp outside, he said. The writing on the back had blurred. He was only replacing it with a dry one. The tiler still had to check the edge that morning, so leave the barrier where it was. I went back and took yesterday's route with the extra two steps. The woman with the cane was coming down. She touched the cane to the railing posts twice. “You go first. I can count those two.”
+
+That afternoon I was trying to find the key to my locker at work. I'd taken my front-door key out to look at so many times lately that the other one had worked around to the inside of the ring. James caught me struggling by the drawers. He thought I was emptying the locker and asked if he could leave his umbrella in it. I said I was still using it, but he was welcome to the spare room. He crouched and tried the umbrella for length. The handle blocked the drawer. Never mind, he'd take it home. As he turned to go he asked what I was stuck on. I passed him the ring. He held it up, glanced at it and gave it back. “Push from this end. Don't pry the other side.”
+
+I got it loose by the window. The key was so light I thought for a second it had dropped to the floor. I wanted to give the locker key a ring of its own. All I had in the drawer was some cotton string. James called over that the stationery stall was still downstairs. If I went, could I see if they had a black binder clip? I came back with two rings and a small box of clips. There'd been only one loose black one, which the man said I could have. I clipped it to the unopened box. James took the one on the outside and gave me the box back.
+
+At home I discovered I'd never put the front-door key back on its ring. I planted both feet in the hall, took it out of my coat pocket on its own, and let myself in. As soon as I heard Monday's little click, my hand knew where to stop. Inside I opened the voice connection and set the two keys separately on the table. After I'd told Lumi about them, she asked if I wanted her to remind me where I kept the door key.
+
+“If I'm looking for it, you can ask where I put it last,” I said. “You don't need to ask me every time whether I've got it.”
+
+She waited a moment. Did I want to leave it on the table tonight? I said I was choosing a place for it right now. I put the door key in the part of the canvas bag with the zip guard. The other one stayed on the table to go back in my work bag in the morning.
